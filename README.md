@@ -11,3 +11,5 @@ The data used in this project was taken from the public database NCBI RefSeq.
 - DENV3: [GCF_000866625.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000866625.1/)
 - DENV4: [GCF_000865065.1](https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000865065.1/)
 
+## Tools and libraries 
+The main language used was Python 3, using Biopython libraries such as Bio.SeqIO,Bio.SeqUtils and Bio.Align. The main data analysis was executed using Pandas and NumPy with the help of Matplotlib and Seaborn for figure visualization.
