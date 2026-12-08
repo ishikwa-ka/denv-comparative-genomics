@@ -20,9 +20,15 @@ Guanine-Cytosine content was calculated using a 200 nt sliding window with a ste
 
 ![GC content variation](dengue_gc_content.png) 
 
-Note the GC content increasing over 50% around the position 10.000 at the end of the genome, this is because the region codes for stem-loops, which are important structures for the virus, as they are used for RNA replication. 
+Note the GC content increasing over 50% around the position 10.000 at the end of the genome, this is because the region codes for stem-loops, which are important structures for the virus, as they are used for RNA replication.   
+
 
 ### 2. Global polyprotein identification 
 After identifiying the main ORF (approximately 3.390 aa), the global pairwise alignment showed an identity between serotypes around 65% to 75%, with a major evolutionary coincidence between DENV1 and DENV3.
 
 ![Identity heatmap](dengue_identity_heatmap.png) 
+
+### 3. Amino acid conservation level 
+The analysis made with windows of 50 aa using DENV1 as a reference, resulted in hypervariable regions between the positions 1.100-1.500 aa. With the local identity plumeting towrads 30-45%, matching with transmembrane proteins such as NS2A and NS2B, which are the most tolerant of mutations. Another interesting finding, is that between the positions 1.700-2.000 aa and 2.900-3.300 sequence identity exceeds 90-98%, corresponding to viral enzymes like helicase (NS3) and RNA-dependent RNA polymerase (NS5).
+
+![Comparative analysis](denv_comparative_analysis.png) 
