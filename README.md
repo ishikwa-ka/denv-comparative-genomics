@@ -25,4 +25,4 @@ Note the GC content increasing over 50% around the position 10.000 at the end of
 ### 2. Global polyprotein identification 
 After identifiying the main ORF (approximately 3.390 aa), the global pairwise alignment showed an identity between serotypes around 65% to 75%, with a major evolutionary coincidence between DENV1 and DENV3.
 
-![Identity heatmap](dengue_identity_heatmap) 
+![Identity heatmap](dengue_identity_heatmap.png) 
