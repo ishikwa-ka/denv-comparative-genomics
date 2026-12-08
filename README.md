@@ -31,4 +31,4 @@ After identifiying the main ORF (approximately 3.390 aa), the global pairwise al
 ### 3. Amino acid conservation level 
 The analysis made with windows of 50 aa using DENV1 as a reference, resulted in hypervariable regions between the positions 1.100-1.500 aa. With the local identity plumeting towrads 30-45%, matching with transmembrane proteins such as NS2A and NS2B, which are the most tolerant of mutations. Another interesting finding, is that between the positions 1.700-2.000 aa and 2.900-3.300 sequence identity exceeds 90-98%, corresponding to viral enzymes like helicase (NS3) and RNA-dependent RNA polymerase (NS5).
 
-![Comparative analysis](denv_comparative_analysis.png) 
+![Comparative analysis](dengue_conservation_profile.png) 
