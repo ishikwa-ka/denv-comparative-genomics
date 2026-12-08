@@ -18,4 +18,4 @@ The main language used was Python 3, using Biopython libraries such as Bio.SeqIO
 ### 1. GC content variation along the genome 
 Guanine-Cytosine content was calculated using a 200 nt sliding window with a step size of 50 nucleotides, a bigger or smaller window would impose problems while analyzing such a big genome like this one (100.700 nt). If it's too small, the graphic could present a lot of "visual noise", with intertwined peaks making it impossible to read.  If it's too big, the smaller regions could be lost during the visualization. 
 
-![GC content variation](contenido_gc_dengue.png) 
+![GC content variation](dengue_gc_content.png) 
